@@ -1,7 +1,20 @@
 # Portfolio
 # 💫 About Me:
-I'm currently learning business analytics software including Python language, SQL, and Power BI.<br><br>Looking to find a job related to geology in my country.
+Recently graduated with a Bachelor of Science in Applied Geology and currently expanding my skills in business analytics tools, including Python, SQL, and Power BI.<br><br>Interested in opportunities related to geology in Malaysia, where I can apply my academic background, technical knowledge, and analytical skills.
 
+
+## 📂 Featured Projects
+
+1. Power BI - Business Analytics Final Project
+Tools: Power BI, DAX, Power Query
+
+Description:
+Developed an interactive Power BI dashboard to analyse business data, identify trends, and present key insights through data visualisation.
+
+Dashboard Preview:
+![Power BI Dashboard](Power%20BI%20final%20project.png)
+
+**Project Files:** [View Power BI Project](./)
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/batrisyia-azmi-2389152a3) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:akmarbtrisya@gmail.com) 
