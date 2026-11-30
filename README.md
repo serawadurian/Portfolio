@@ -1,5 +1,5 @@
-# Portfolio
-# 💫 About Me:
+# 🗂️ Portfolio
+# 💫🪨 About Me:
 Recently graduated with a Bachelor of Science in Applied Geology and currently expanding my skills in business analytics tools, including Python, SQL, and Power BI.<br><br>Interested in opportunities related to geology in Malaysia, where I can apply my academic background, technical knowledge, and analytical skills.
 
 
