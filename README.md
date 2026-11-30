@@ -12,9 +12,9 @@ Description:
 Developed an interactive Power BI dashboard to analyse business data, identify trends, and present key insights through data visualisation.
 
 Dashboard Preview:
-![Power BI Dashboard](Power%20BI%20final%20project.png)
+![Power BI Dashboard](https://raw.githubusercontent.com/serawadurian/Foundation-of-Business-Analytics-Final-Project-Power-BI-/main/Power%20BI%20final%20project.png)
 
-**Project Files:** [View Power BI Project](./)
+**Project Files:** [View Power BI Project on GitHub](https://github.com/serawadurian/Foundation-of-Business-Analytics-Final-Project-Power-BI-)
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/batrisyia-azmi-2389152a3) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:akmarbtrisya@gmail.com) 
